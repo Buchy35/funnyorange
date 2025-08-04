@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Funny Orange Home</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../assets/funnyorange.png" type="image/png">
+</head>
+<body style="background-image: url('../assets/websitebackgroundPNG.png') ; background-repeat: repeat; background-size: 500px 500px;">
+
+  <!-- Fixed Sidebar -->
+
+  <div class="sidebar">
+
+    <div class="sidebar-image">
+      <img src="../assets/FOL_LOGO_PNG.png" alt="two dogs" class="sidebar-image">
+    </div>
+
+    <h2>Menu</h2>
+    <a href="../home" class="active-button" style="color: yellow">Home</a>
+    <a href="../catalog" class="sidebar-button">Catalog</a>
+    <a href="../shop" class="sidebar-button">Shop</a>
+    <a href="../about" class="sidebar-button">About</a>
+    <a href="../contact" class="sidebar-button">Contact</a>
+    <a href="../guestbook" class="sidebar-button">Guest Book</a>
+
+    <div class="social-icons" style="display: flex; justify-content: center; gap: 10px;">
+
+      <a href="https://www.instagram.com/funnyorangelabel/" target="_blank">
+        <img src="../assets/Instagram-Logo.png" alt="Instagram" style="width: 40px; height: 40px;">
+      </a>
+
+      <a href="https://x.com/funnyorangeYYJ" target="_blank">
+        <img src="../assets/twitter-logo.png" alt="YouTube" style="width: 40px; height: 40px;">
+      </a>
+
+      <a href="https://funnyorangelabel.bandcamp.com/" target="_blank">
+        <img src="../assets/bandcamp.png" alt="Bandcamp" style="width: 41px; height: 41px;">
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- ------------------------------------------------------------------------ -->
+
+  <!-- Main Content -->
+
+  <div class="content">
+
+    <!-- latest releases -->
+  
+    <h2 id="releases">LATEST RELEASES</h2>
+
+    <div class="carousel-container">
+      <div class="carousel-slides" id="carouselSlides">
+        
+        <!--slide one-->
+        <div class="carousel-slide">
+          <a href="../fol1/">
+            <div class="highlight-text">
+              <img src="../assets/ASAACover.jpg" alt="Release 1" class="highlight-image">
+              <div class="text-block">
+                <p>fol1</p>
+                <p>As Small As Ants</p>
+                <p>This Is The Glasshouse</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!--slide two-->
+        <div class="carousel-slide">
+          <a href="../fol2/">
+            <div class="highlight-text">
+              <img src="../assets/badluckpearl.png" alt="Release 2" class="highlight-image">
+              <div class="text-block">
+                <p>fol2</p>
+                <p>S/T</p>
+                <p>Bad Luck Pearl</p>
+              </div>
+            </div>
+        </a>
+        </div>
+
+      </div>
+
+    <div class="carosuel-buttons">
+      <button onclick="prevSlide()">&#10094</button>
+      <button onclick="prevSlide()">&#10095</button>
+    </div>
+
+  </div>
+
+  <!-- news -->
+
+  <h2 id="news">NEWS</h2>
+  <div class="news-highlight-text">
+    <div class="text-block">
+      <p style="color: white; font-size: large;">02.26.2003 - a new baby boy</p>
+      <p>congratulations to heather and eric dunn on the birth of their new baby boy, Kian.</p>
+    </div>
+  </div>
+
+  <!--
+  
+  <p></p>
+
+  <div class="text-block">
+    <p style="margin: 0 10px; color: white; font-size: large;">02.26.2003 - a new baby boy</p>
+    <p style="margin: 0 10px;">congratulations to heather and eric dunn on the birth of their new baby boy, Kian.</p>
+  </div>
+
+  <p></p>
+
+  <div class="news-highlight-text">
+    <div class="text-block">
+      <p style="color: white; font-size: large;">01.01.2000 - help!</p>
+      <p>is this working?</p>
+    </div>
+  </div>
+
+  <p></p>
+
+  <div class="text-block">
+    <p style="margin: 0 10px; color: white; font-size: large;">0?.0?.4000BC - ooga booga</p>
+    <p style="margin: 0 10px;">ooga boogie booga woogy boog</p>
+  </div>
+
+-->
+
+  <p></p>
+
+  <h2 style="margin-bottom: 50px;"></h2>
+
+
+
+  <h2 id="mail">JOIN OUR MAILING LIST!</h2>
+
+  <div class="highlight-text">
+    <form id="myForm">
+      <input type="email" id="emailInput" name="email" placeholder="Enter your email" required />
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <h2 style="margin-bottom: 50px;"></h2>
+
+  <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/3nAwT8FHXJHg6qFQJDkHuD?utm_source=generator&theme=0" width="720px" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
+</div>
+  
+
+<!-- dog rotating script -->
+
+
+  <script>
+    const image = document.querySelector('.sidebar-image');
+    let rotating = false;
+    let angle = 0;
+    let frame;
+  
+    function rotate() {
+      // Smaller random jumps for a jittery feel (more erratic)
+      const step = Math.floor(Math.random() * 3) + 1; // Random jump from 1 to 3 degrees
+      angle += step; // Increase the angle with small but erratic increments
+      image.style.transform = `rotate(${angle}deg)`;
+  
+      // Continue the animation in a "jerky" manner
+      frame = requestAnimationFrame(rotate);
+    }
+  
+    image.addEventListener('mouseenter', () => {
+      if (!rotating) {
+        rotating = true;
+        frame = requestAnimationFrame(rotate);
+      }
+    });
+  
+    image.addEventListener('mouseleave', () => {
+      rotating = false;
+      cancelAnimationFrame(frame);
+      image.style.transform = `rotate(${angle}deg)`; // Lock final angle
+    });
+  </script>
+
+<script>
+  let currentIndex = 0;
+  const slides = document.getElementById('carouselSlides');
+  const totalSlides = slides.children.length;
+
+  function showSlide(index) {
+    currentIndex = (index + totalSlides) % totalSlides;
+    slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+  }
+
+  function nextSlide() {
+    showSlide(currentIndex + 1);
+  }
+
+  function prevSlide() {
+    showSlide(currentIndex - 1);
+  }
+
+</script>
+
+<script>
+  function toggleSidebar() {
+    const sidebar = document.querySelector('.sidebar');
+    sidebar.classList.toggle('active');
+  }
+</script>
+
+
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbwhdo2TZTiUPC3E2UipEwBzquRLc5rZ6FJw0mJNo6gtVmxvjkcCWsoPXyUtNCP1KPOu/exec';
+
+  document.getElementById('myForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById('emailInput').value;
+
+    fetch(`${scriptURL}?email=${encodeURIComponent(email)}`)
+      .then(response => response.json())
+      .then(data => {
+        if(data.result === "Success") {
+          alert('Thanks for joining Funny Orange Mail!');
+        } else {
+          alert('Error: ' + data.message);
+        }
+      })
+      .catch(error => {
+        console.error('Error!', error.message);
+        alert('There was an error submitting the form.');
+      });
+  });
+</script>
+</body>
+</html>
