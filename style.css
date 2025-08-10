@@ -7,6 +7,8 @@ body {
     color: yellow;
   }
   
+  /* GENERAL */
+
   /* Fixed Sidebar */
   .sidebar {
     display: flex;
@@ -134,51 +136,14 @@ body {
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.8), 2px 2px 5px rgba(0,0,0,0.2);
   }
   
-  
-  /* Content area pushed to the right */
+  /* Content Area */
+
   .content {
     margin-left: 200px;
     padding: 20px;
   }
 
-  video.animated-border {
-    object-fit: fill;     
-    aspect-ratio: auto;   
-  }
-
-  .message {
-    background: #f0f0f0;
-    padding: 10px;
-    margin: 10px 0;
-    border-radius: 5px;
-  }
-
-  .highlight-text {
-    background-color: rgb(255, 145, 0);
-    padding: 10px;
-    border-radius: 0; /* Square corners */
-    display: inline-flex;
-    align-items: center;
-    gap: 10px; /* Space between image and text */
-  }
-
-  .news-highlight-text {
-    background-color: rgb(255, 145, 0);
-    padding: 10px;
-    border-radius: 0; /* Square corners */
-    width: 700px;
-    align-items: center;
-    gap: 10px; /* Space between image and text */
-  }
-  
-  .highlight-image {
-    max-width: 200px;
-    height: auto;
-  }
-
-  .text-block p {
-    margin: 0;
-  }
+  /* Carousel */
 
   .carousel-wrapper {
     position: relative;
@@ -209,7 +174,6 @@ body {
     font-weight: bold;
   }
   
-  /* Carousel Buttons */
   .carousel-button {
     position: absolute;
     top: 50%;
@@ -223,7 +187,6 @@ body {
     z-index: 2;
   }
   
-  /* Position buttons outside the container */
   .carousel-button.prev {
     left: -40px;
   }
@@ -232,12 +195,62 @@ body {
     right: -40px;
   }
   
-  /* Hover state */
   .carousel-button:hover {
     background-color: red;
     color: white;
     border: 3px inset white;
     box-shadow: none;
+  }
+
+  .carousel-slide img:hover {
+    outline: 4px solid red;
+    outline-offset: -4px; /* makes it appear inside */
+    border-radius: 10px;
+    animation: outlinePulse 2s infinite;
+  }
+
+  .text-block p {
+    margin: 0;
+  }
+
+  .highlight-text {
+    background-color: rgb(255, 145, 0);
+    padding: 10px;
+    border-radius: 0; /* Square corners */
+    display: inline-flex;
+    align-items: center;
+    gap: 10px; /* Space between image and text */
+  }
+
+  .news-highlight-text {
+    background-color: rgb(255, 145, 0);
+    padding: 10px;
+    border-radius: 0; /* Square corners */
+    width: 700px;
+    align-items: center;
+    gap: 10px; /* Space between image and text */
+  }
+  
+  .highlight-image {
+    max-width: 200px;
+    height: auto;
+  }
+
+  .message {
+    background: #f0f0f0;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+  }
+
+  /* Catalog / Release Pages */
+
+  .artist {
+    font-weight: bold;
+  }
+
+  .title {
+    font-style: italic;
   }
 
   .release {
@@ -266,27 +279,6 @@ body {
     animation: outlinePulse 2s infinite;
   }
 
-  @keyframes outlinePulse {
-    0%   { outline-color: red; }
-    50%  { outline-color: yellow; }
-    100% { outline-color: red; }
-  }
-
-  .carousel-slide img:hover {
-    outline: 4px solid red;
-    outline-offset: -4px; /* makes it appear inside */
-    border-radius: 10px;
-    animation: outlinePulse 2s infinite;
-  }
-
-  .artist {
-    font-weight: bold;
-  }
-
-  .title {
-    font-style: italic;
-  }
-
   .release-container {
     display: flex;
     flex-wrap: wrap;
@@ -307,7 +299,6 @@ body {
   }
 
   .release-page-pics img {
-    width: 400px;
     margin-top: 20px;
   }
 
@@ -355,6 +346,17 @@ body {
     border: 4px solid red;
     animation: borderPulse 2s infinite;
     border-radius: 10px;
+  }
+
+  video.animated-border {
+    object-fit: fill;     
+    aspect-ratio: auto;   
+  }
+
+  @keyframes outlinePulse {
+    0%   { outline-color: red; }
+    50%  { outline-color: yellow; }
+    100% { outline-color: red; }
   }
   
   @keyframes borderPulse {

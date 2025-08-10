@@ -2,20 +2,23 @@
 <html>
 <head>
   <meta charset="UTF-8">
+  
   <title>Funny Orange Home</title>
   <link rel="stylesheet" href="../style.css">
   <link rel="icon" href="../assets/funnyorange.png" type="image/png">
+
 </head>
+
 <body style="background-image: url('../assets/websitebackgroundPNG.png') ; background-repeat: repeat; background-size: 500px 500px;">
 
   <!-- Fixed Sidebar -->
-
   <div class="sidebar">
 
     <div class="sidebar-image">
       <img src="../assets/FOL_LOGO_PNG.png" alt="two dogs" class="sidebar-image">
     </div>
-
+    
+    <!-- Sidebar Menu -->
     <h2>Menu</h2>
     <a href="../home" class="active-button" style="color: yellow">Home</a>
     <a href="../catalog" class="sidebar-button">Catalog</a>
@@ -24,6 +27,7 @@
     <a href="../contact" class="sidebar-button">Contact</a>
     <a href="../guestbook" class="sidebar-button">Guest Book</a>
 
+    <!-- Social Icons -->
     <div class="social-icons" style="display: flex; justify-content: center; gap: 10px;">
 
       <a href="https://www.instagram.com/funnyorangelabel/" target="_blank">
@@ -42,7 +46,7 @@
 
   </div>
 
-  <!-- ------------------------------------------------------------------------ -->
+  <!-- ----------------------------------------------------------------------------------------------------------- -->
 
   <!-- Main Content -->
 
@@ -102,7 +106,7 @@
     </div>
   </div>
 
-  <!--
+  <!-- OLD NEWS
   
   <p></p>
 
@@ -133,8 +137,7 @@
 
   <h2 style="margin-bottom: 50px;"></h2>
 
-
-
+  <!-- Mailing List Signup -->
   <h2 id="mail">JOIN OUR MAILING LIST!</h2>
 
   <div class="highlight-text">
@@ -151,39 +154,39 @@
 </div>
   
 
+
 <!-- dog rotating script -->
-
-
-  <script>
-    const image = document.querySelector('.sidebar-image');
-    let rotating = false;
-    let angle = 0;
-    let frame;
+<script>
+  const image = document.querySelector('.sidebar-image');
+  let rotating = false;
+  let angle = 0;
+  let frame;
   
-    function rotate() {
-      // Smaller random jumps for a jittery feel (more erratic)
-      const step = Math.floor(Math.random() * 3) + 1; // Random jump from 1 to 3 degrees
-      angle += step; // Increase the angle with small but erratic increments
-      image.style.transform = `rotate(${angle}deg)`;
+  function rotate() {
+    // Smaller random jumps for a jittery feel (more erratic)
+    const step = Math.floor(Math.random() * 3) + 1; // Random jump from 1 to 3 degrees
+    angle += step; // Increase the angle with small but erratic increments
+    image.style.transform = `rotate(${angle}deg)`;
   
-      // Continue the animation in a "jerky" manner
+    // Continue the animation in a "jerky" manner
+    frame = requestAnimationFrame(rotate);
+  }
+  
+  image.addEventListener('mouseenter', () => {
+    if (!rotating) {
+      rotating = true;
       frame = requestAnimationFrame(rotate);
     }
+  });
   
-    image.addEventListener('mouseenter', () => {
-      if (!rotating) {
-        rotating = true;
-        frame = requestAnimationFrame(rotate);
-      }
-    });
-  
-    image.addEventListener('mouseleave', () => {
-      rotating = false;
-      cancelAnimationFrame(frame);
-      image.style.transform = `rotate(${angle}deg)`; // Lock final angle
-    });
-  </script>
+  image.addEventListener('mouseleave', () => {
+    rotating = false;
+    cancelAnimationFrame(frame);
+    image.style.transform = `rotate(${angle}deg)`; // Lock final angle
+  });
+</script>
 
+<!-- Carousel Script -->
 <script>
   let currentIndex = 0;
   const slides = document.getElementById('carouselSlides');
@@ -211,7 +214,7 @@
   }
 </script>
 
-
+<!-- Newsletter Script -->
 <script>
   const scriptURL = 'https://script.google.com/macros/s/AKfycbwhdo2TZTiUPC3E2UipEwBzquRLc5rZ6FJw0mJNo6gtVmxvjkcCWsoPXyUtNCP1KPOu/exec';
 
