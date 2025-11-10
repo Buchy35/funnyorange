@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Funny Orange Catalog</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../assets/funnyorange.png" type="image/png">
+
+  <style>
+
+    /* Container that holds both images */
+    .fade-container {
+      position: relative;
+      width: 380px;
+      height: 380px;
+    }
+
+    /* Both images stacked on top of each other */
+    .fade-container img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      opacity: 0;
+      animation: fade 6s infinite;
+    }
+
+    /* First image starts first */
+    .fade-container img:first-child {
+      animation-delay: 0s;
+    }
+
+    /* Second image starts halfway through */
+    .fade-container img:last-child {
+      animation-delay: 3s; /* half of total duration */
+    }
+
+    /* Keyframes control the fading pattern */
+    @keyframes fade {
+      0%   { opacity: 0; }
+      10%  { opacity: 1; }
+      40%  { opacity: 1; }
+      50%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+  </style>
+
+</head>
+
+<body style="background-image: url('../assets/websitebackgroundPNG.png') ; background-repeat: repeat; background-size: 500px 500px;">
+
+  <!-- Fixed Sidebar -->
+  <div class="sidebar">
+
+    <div class="sidebar-image">
+      <img src="../assets/FOL_LOGO_PNG.png" alt="two dogs" class="sidebar-image">
+    </div>
+
+    <h2>Menu</h2>
+    <a href="../home" class="sidebar-button">Home</a>
+    <a href="../catalog" class="active-button"style="color: yellow">Catalog</a>
+    <a href="../shop" class="sidebar-button">Shop</a>
+    <a href="../about" class="sidebar-button">About</a>
+    <a href="../contact" class="sidebar-button">Contact</a>
+    <a href="../guestbook" class="sidebar-button">Guest Book</a>
+
+    <div class="social-icons" style="display: flex; justify-content: center; gap: 10px;">
+
+      <a href="https://www.instagram.com/funnyorangelabel/" target="_blank">
+        <img src="../assets/Instagram-Logo.png" alt="Instagram" style="width: 40px; height: 40px;">
+      </a>
+
+      <a href="https://x.com/funnyorangeYYJ" target="_blank">
+        <img src="../assets/twitter-logo.png" alt="YouTube" style="width: 40px; height: 40px;">
+      </a>
+
+      <a href="https://funnyorangelabel.bandcamp.com/" target="_blank">
+        <img src="../assets/bandcamp.png" alt="Bandcamp" style="width: 41px; height: 41px;">
+      </a>
+
+    </div>
+  </div>
+
+  <!-- Main Content -->
+    
+    <div class="release-content">
+
+        <div class="release-page-pics">
+            <div class="fade-container">
+              <img class="animated-border" src="../assets/867-tape.jpg" alt="867TAPE";>
+              <img class="animated-border" src="../assets/867-cd.jpg" alt="867CD";>
+            </div>
+        </div>
+
+        <div class="release-page">
+            <p style="font-weight: bold">This Is The Glasshouse</p>
+            <p style="font-style: italic">867</p>
+            <p>released November 10, 2024</p>
+            <p>fol003 [11.10.2025]</p>
+            <p>fol003CD [11.10.2025]</p>
+        </div>
+
+        <div class="release-page-pics">
+            <img class="animated-border" style="margin-left: 20px; height:382px" src="../assets/topaz-draw.jpg" alt="zeke";>
+        </div>
+
+    </div>
+
+    <div class="embed-with-text">
+        <div class="release-embed">
+
+          <a href="https://thisistheglasshouse.bandcamp.com/album/867" class="buy-button">BUY THIS TAPE/CD!</a>
+
+          <iframe style="border-radius:12px;" src="https://open.spotify.com/embed/album/58Llb22QYZsh84c79agEnc?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          <iframe style="border: 0;" src="https://bandcamp.com/EmbeddedPlayer/album=17630757/size=large/bgcol=333333/linkcol=e99708/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://thisistheglasshouse.bandcamp.com/album/867">867 by This Is The Glasshouse</a></iframe>
+          <!--<iframe width="400" height="150" src="https://www.youtube.com/embed/wRsvnb4ozOM?si=v2TRyA1dEUXmDtKc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+
+          <p style="margin-bottom: 0px;">1) Streetlight By Streetlight (05:36) </p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">2) Before Machinery (08:37)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">3) Southpaw (03:39)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">4) January (09:51)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">5) 7Bass / Lorne (06:25)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">6) Two-Headed Calf (03:38)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">7) 867 (09:34)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">8) Old George (10:21)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">9) October (03:35)</p>
+          <p style="margin-top: 0px; margin-bottom: 0px;">10) Robinson (07:40)</p>
+          <p></p>
+        </div>
+
+        <div class="embed-text-wrapper">
+
+            <div class="embed-text" style="width: 585px">
+              <p>It is no exaggeration to say that the creation of this record nearly killed my love for making music. Half-jokes to my friends about how “it’ll all be better in November after this is album is finished and I’ll never have to do music again” were shared with the same semi-truthfullness that one would talk about a imminently due school paper with. It is still shocking to me how just ten tracks very effectively ruined my mental fortitude; slowly grinding it down until I had memorized every pitch and sound of each song; each element containing some kind of small story or executive decision that had to be made at a point. If you could see the level of obsessive and detailed consideration that those involved with the creation of this record saw consume me over the past 12 months, it would be easy to understand why that on the final hour of its original release date, I had the worst panic attack of my life. I was really, actually, saying goodbye to this thing that I had been working on just about every day since mid-November 2023 (and some of these lyrics, such as those for Robinson, had been used in scrapped songs going back all the way to early 2021). For the days I chose not to work on it, it still occupied the bulk of my daily thoughts and habits. In the end, I could not cope with this and decided that it was far easier to simply walk away from my laptop and go to sleep in tears, made no easier by the fact that I had not properly slept or fed myself in weeks. I come to you now as someone who is more prepared to not only let those uninvolved with this record listen to it in full, but also as someone willing to step back and call this project finished by enshrining its contents in uneditablity. Cole and I are so thankful of those who have taken part in the promotion of this record (despite the two deadline pushbacks), and I still cannot believe the praise As Small As Ants has received from so many people who I don’t even know (and those who I got to know from it). We hope that this record can do something for you that few can. We hope that you can hear the self-destructive amount of time and effort that was put into this record, manifest in its attention to detail and emotional honesty.</p>
+            </div>
+
+            <!--<div class="embed-text">
+                    <p>Kian Dunn - Alto Sax (1,2,6,11,13)</p>
+                    <p>Jayda Thor - Cello (2,11,14)</p>
+                    <p>Alan Osmundson - Trumpet (3,10)</p>
+                    <p>Artemis Gallegos - Bass (11,13)</p>
+                    <p>Justin Graham - Drumkit (1,11,13)</p>
+                    <p>Rhye Politylo - Baritone Sax (1,2,4,11,13,14)</p>
+                    <p>Max Blechman - Tenor Sax (8)</p>
+                    <p>Taren Garber - Tenor Sax (4,11)</p>
+                    <p>Noah Ord - Violin (1,2,4,11,13)</p>
+                    <p>Robyn Hendry - Trumpet (1,2,4,13)</p>
+                    <p>Alessio Iso - Accordion (12)</p>
+                    <p>Nolan Wood - Tenor Sax (1,2,13)</p>
+                    <p>Robin Savonet - Euphonium (8)</p>
+                    <p>JJ Payne - Baritone Horn (1,2,11)</p>
+                    <p>Aisling Dunn - Flute (11)</p>
+                    <p>Aeden Parenteau - Guitar (1), Composition (1)</p>
+                    <p>Selena Savage - Trombone (2,3,6,10,13), Vox (1,2,4,6)</p>
+                    <p>Isaac Boensch - Harpsichord (4)</p>
+                    <p>Eli Lyons - Bassoon (1,2,11,13)</p>
+                    <p>Remi Lataste - Alto Sax (11)</p>
+                    <p>Bennett Pick - Piano (6), Composition (1)</p>
+                    <p>Rae Benson - Bass Clarinet (1,2,11,13)</p>
+                    <p>Eneko Rodríguez - Violin (11)</p>
+                    <p>Rosie Drown - Alto Sax (1,2,3), Tenor Sax (3), Flute (2,3,13), Clarinet (3,11)</p>
+                    <p>Justine Fietz - Tenor Sax (2)</p>
+                    <p>Sylvia Zmucki - Alto Sax (12)</p>
+                    <p>Shukri Sahari - Flute (8)</p>
+                    <p>Daniel Rowland - Oboe (3)</p>
+                    <p>Tannen Falkenberg - Composition (11)</p>
+                    <p>Ethan, Nikki, Stella, Tamsen, Bennett - Backing Vox (4)</p>
+                    <p>Justin, Luna, Shifala, Jake - Backing Vox (1)</p>
+                    <p>Ezekiel Dukart - Vox (1,2,3,4,5,6,8,9,11,12,13,14), Guitar (3,4,5,6,13,14), Piano (2,3,7,8,10,12,13), Bass Guitar (2,3,6,8,14), Drumkit (2,3,4,5,6,8,9,10,11,14), Additional Percussion (all tracks), Vibraphone (2,6,11,13,14), Harpsichord (2,5,11), Xylophone (5,6,11,13), Glockenspiel (6,10,11,12,13,14), Sampling (4,5,13), Toy Piano (2,3,5,6), Synthesizer (1,4,5,6,7,8,9,10), Programming (4,5,8,12), Melodica (2,6,9,11), Reed Organ (3,6,9), Timpani (11,14), Kalimba (8), Chimes (11,13), Ukulele (8), Wurlitzer (11,13), Washboard (3)</p>
+                    <p>2eds - Artwork</p>
+                    <p>Unibrawn - Artwork (13)</p>
+
+
+            </div> -->
+        </div>
+
+    </div>
+
+    
