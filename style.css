@@ -409,3 +409,19 @@ body {
     color: yellow;
     border: 3px solid yellow;
   }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    color: white;
+  }
+  
+  th, td {
+    border: 1px solid white;
+    padding: 6px 10px;
+    text-align: left;
+  }
+  
+  th {
+    color: yellow;
+  }
